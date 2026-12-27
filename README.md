@@ -32,7 +32,7 @@ The phone and desktop heads are still there: `src/WordPuzzle` targets `net11.0-a
 3. **`src/WordPuzzle/GameSquare.cs` and `MainPage.xaml.cs`** — two sizes were only defined for Android, iOS, Windows and Mac Catalyst; an `#else` gives other platforms (the web) the desktop values.
 4. **`src/WordPuzzle/MauiProgram.cs`** — `CreateMauiApp` takes an optional `Action<MauiAppBuilder>` so a host can add
    its own setup. The phone heads call it with no argument, as before.
-5. **`src/WordPuzzle.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo` package and one line in
+5. **`src/WordPuzzle.Web/`** (new) — an empty ASP.NET Core project with the `AppMare.Mauneo.Maui` package and one line in
    `Program.cs`:
 
    ```csharp
